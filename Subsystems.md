@@ -20,7 +20,6 @@ The action server uses a special format that has no input value, only feedback f
 You then need to make an action client in (file here) to ensure both ends of the communication work. (further instructions tbd) 
 
 
-
 ## GUI
 
 The GUI works through a main window made in app.py (format?), which in essence makes a box that the GUI operates within. The actual content of 
