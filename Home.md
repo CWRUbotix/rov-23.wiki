@@ -1,11 +1,10 @@
-Welcome to the rov-23 wiki!
+## Welcome to the rov-23 wiki!
 
-Please head over to [Enivironment Setup](Environment-Setup.md) to setup your environment. 
+<p> Please head over to [Enivironment Setup](Environment-Setup.md) to setup your environment. </p> 
 
-Once you're done, I suggest you start reading with [Architecture](Architecture.md) and then go on to the [subsystems](Subsystems.md).
+<p> Once you're done, I suggest you start reading with [Architecture](Architecture.md) and then go on to the [subsystems](Subsystems.md). </p>
 
 Have fun, and good luck,
 
 \- Tyler Zupfer 
-
-Documentation Lead and chaos agent
+<br> Documentation Lead and chaos agent
