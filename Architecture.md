@@ -11,6 +11,6 @@ Server – Acts on a request that a Client sends
 ### Control Flow
 FIgure 1 shows the logic flow for the 2022-2023 season. Expect something similar for the following years.
 
-![image](Flowchart.png)
+![image](images/Flowchart.png)
 
 (Fill in with an explanation of the control flow, I can do that soon™)
