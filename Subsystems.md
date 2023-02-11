@@ -13,11 +13,12 @@ The tasks are listed below:
 - (To be listed here)
 
 #### How to make a new task:
-(To be added)
+The task functions as an action server, and can be made in whatever node you are running your preexisting code in. Please see ROS2 Wiki on making an action server (link coming soon) to make one.
 
-Essential: Nodes that advertise tasks under 1 umberella
-Service - Int ID for a task conversted to an enum
-Send it an integer, it will cancel whatever's running and run whatever is requested
+The action server uses a special format that has no input value, only feedback for textual feedback (look in code for params)
+
+You then need to make an action client in (file here) to ensure both ends of the communication work. (further instructions tbd) 
+
 
 
 ## GUI
