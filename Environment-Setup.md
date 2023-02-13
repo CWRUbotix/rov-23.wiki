@@ -23,7 +23,7 @@ sudo apt install curl
 ```
 Download the install script
 ``` 
-curl -o install.sh https://raw.githubusercontent.com/cwruRobotics/.github/main/ROS2-Install-Galactic.sh
+curl -o install.sh https://raw.githubusercontent.com/cwruRobotics/rov-23/main/surface/surface_main/scripts/ROS2-Install-Galactic.sh
 ```
 Run the install script
 ```
