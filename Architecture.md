@@ -21,9 +21,7 @@ From there we have 3 main systems, the Surface Computer, the Pi and the Float
 ##### Surface Computer
 One of our goals of using ROS was to offload as much processing as possible from the Pi on the ROV. As such, the surface computer manages input, manages tasks, and handles much of the main control of systems. 
 
-To manage input, the surface computer publishes both keyboard and PS5 controller data to ROS topics to be used when applicable.
-
-To manage tasks, there is/will be a dropdown menu which interfaces with the input manager as described in the [subsystems documentation](subsystems.md). 
+To manage input, the surface computer publishes both keyboard and Puown menu which interfaces with the input manager as described in the [subsystems documentation](subsystems.md). 
 
 Other task stuff 
 - Tasks/selector
@@ -44,3 +42,4 @@ The Relay interface interfaces over the I/O board through I2C to the manipulator
 
 ##### Float
 Float exists and kinda does its own thing, ask hardware or Eric if you need more info about the float. From a software perspective, it's a black box that we only touch through the Eric Yarnot.
+passwd
