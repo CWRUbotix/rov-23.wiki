@@ -29,7 +29,10 @@ Other task stuff
   - realsense stuff will end up being a task
   - teleop control is a task - 1 man control task
 
+The surface computer will also run various control nodes as needed, doing as much of the ROS to hardware translation as possible to ensure the Pi doesn't g
+
 The surface computer will also run various control nodes as needed, doing as much of the ROS to hardware translation as possible to ensure the Pi doesn't get overloaded. 
+et overloaded. 
 
 ##### Pi 
 The Pi contains mostly hardware interface things, working with the cameras, the Pixhawk and the Relays for I2C control of the manipulators.
