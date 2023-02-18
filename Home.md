@@ -7,4 +7,4 @@ Once you're done, I suggest you start reading with [Architecture](https://github
 Have fun, and good luck,
 
 \- Tyler Zupfer 
-<br> Documentation Lead and chaos agent
+<br> Chief Documentarian and chaos agent
