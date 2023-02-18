@@ -8,9 +8,13 @@ The main node is a ROS Node that advertises all the runnable tasks under one big
 This service takes an integer id as an input and sends back 'ok' to affirm the scheduler is in fact alive. This id is processed through an internal enum. The service canceles the current running task and runs the selected task.
 
 #### To be added: Topic with the currently running task
+[//]: <> (Finish Documenting Topics/publishers that exist in each? node)
+
 
 ### Tasks 
-The tasks are designed to be autonomous or tele-op tasks that can be run from any robot state. (This is not confirmed)
+The tasks are designed to be autonomous or tele-op tasks that can be run from any* robot state. 
+<br> *(This is not confirmed)
+
 The tasks are listed below:
 - (To be listed here)
 [//]: <> (TODO: Finish List)
@@ -22,11 +26,13 @@ The action server uses a special format that has no input value, only feedback f
 
 [//]: <> (TODO: look in code for params)
 
-You then need to make an action client in (file here) to ensure both ends of the communication work. 
-[//]: <> (TODO: Add file link through github)
+You then need to make an action client in [here](https://github.com/cwruRobotics/rov-23/blob/main/surface/task_selector/task_selector/task_requestor.py) to ensure both ends of the communication work. 
 
-[//]: <> (TODO: further instructions tbd) 
 
+The basic structure of the action/node should follow the example of the basic timed/not task nodes found on GitHub [here](https://github.com/cwruRobotics/rov-23/tree/main/surface/task_selector/task_selector).
+
+Ask Eric/Ben for more further instructions.
+<br> More documentation may come later.
 
 ## GUI
 
@@ -43,3 +49,12 @@ Within each module there are PyQT signals, which change the actual GUI and are n
 To be added
 
 [//]: <> (TODO: Add)
+
+## Human Input (PS5 and Keyboard Control)
+
+### PS5
+
+[//]: <> (TODO: Add)
+
+### Keyboard
+
