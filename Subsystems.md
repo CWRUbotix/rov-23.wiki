@@ -3,21 +3,29 @@ The task scheduler works on the principle that only one task should be running a
 
 ### Main Node
 The main node is a ROS Node that advertises all the runnable tasks under one big umbrella. This node also handles running and cancelling running tasks through a service.
+
 #### Run Task Service
 This service takes an integer id as an input and sends back 'ok' to affirm the scheduler is in fact alive. This id is processed through an internal enum. The service canceles the current running task and runs the selected task.
+
 #### To be added: Topic with the currently running task
 
 ### Tasks 
 The tasks are designed to be autonomous or tele-op tasks that can be run from any robot state. (This is not confirmed)
 The tasks are listed below:
 - (To be listed here)
+[//]: <> (TODO: Finish List)
 
 #### How to make a new task:
-The task functions as an action server, and can be made in whatever node you are running your preexisting code in. Please see ROS2 Wiki on making an action server (link coming soon) to make one.
+The task functions as an action server, and can be made in whatever node you are running your preexisting code in. Please see ROS2 Wiki on making an action server [Link Here](https://docs.ros.org/en/foxy/Tutorials/Intermediate/Writing-an-Action-Server-Client/Py.html) to make one.
 
-The action server uses a special format that has no input value, only feedback for textual feedback (look in code for params)
+The action server uses a special format that has no input value, only feedback for textual feedback 
 
-You then need to make an action client in (file here) to ensure both ends of the communication work. (further instructions tbd) 
+[//]: <> (TODO: look in code for params)
+
+You then need to make an action client in (file here) to ensure both ends of the communication work. 
+[//]: <> (TODO: Add file link through github)
+
+[//]: <> (TODO: further instructions tbd) 
 
 
 ## GUI
@@ -32,4 +40,6 @@ The GUI currently has 3 themes, light (default), dark and watermelon. Feel free 
 Within each module there are PyQT signals, which change the actual GUI and are not to go outside of the module they were created within. Each module also has one or more custom built event nodes which communicate with the ROS network at large, and also between the modules.  They operate based on multithreading in Python and spinning things, ask Benjamin for more details.
 
 #### How to make a new module:
-(To be added)
+To be added
+
+[//]: <> (TODO: Add)
