@@ -20,13 +20,13 @@ Set the Subnet Mask to ```255.255.255.0```
 
 ### Sharing Internet Connection
 
-Now we will make sure the pi has internet connection. Go back to the System Preferences menu and select select the "Sharing" icon (looks like a blue folder).
+Now we will make sure the pi has internet connection. Go back to the System Preferences menu and select the "Sharing" icon (looks like a blue folder).
 
 Select "Internet Sharing" from the list on the left. You should now see a list of ports on the right. Select the relevant ports. If you are using the club's USB to ethernet adapter, select "USB 10/100 LAN". If you are using an additional adapter, since Mac Book's have like no ports, select any additional adapters (probably "USB ... LAN").
 
 Once you have selected the ports, click the checkbox next to "Internet Sharing" to turn on Internet Sharing. 
 
-If you get a message that says "Your Internet connection cannot be shared because it is protected by 802.1X. Choose a different network to share or disable Internet Sharing.", turn off Internet Sharing, select a different WiFi network (CaseGuest seems to work, CaseWireless does not work), and then turn it on again.
+If you get a message that says "Your Internet connection cannot be shared because it is protected by 802.1X. Choose a different network to share or disable Internet Sharing.", turn off Internet Sharing, select a different WiFi network (CaseGuest seems to work, CaseWireless does not work), and then turn it on again. Repeat this step until you don't get an error.
 
 <br>
 
