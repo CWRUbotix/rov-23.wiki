@@ -52,6 +52,9 @@ PING google.com (172.217.0.174): 56 data bytes
 64 bytes from 172.217.0.174: icmp_seq=1 ttl=112 time=47.239 ms
 ...
 ```
+
+If this isn't working, tough luck broski.
+
 <br>
 
 # Windows tutorial
