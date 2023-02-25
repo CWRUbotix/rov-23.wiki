@@ -32,7 +32,7 @@ If you get a message that says "Your Internet connection cannot be shared becaus
 
 ### SSHing into the pi
 
-Run the following command in your terminal (you should be on Mac OS and NOT Linux):
+Run the following command in your terminal (you should be on Mac OS and NOT a virtual machine):
 
 ```ssh rov@192.168.2.2```
 
