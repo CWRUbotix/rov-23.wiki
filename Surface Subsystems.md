@@ -31,7 +31,7 @@ The tasks are listed below:
 
 The task functions as an action server, and can be made in whatever node you are running your preexisting code in. Please see ROS2 Wiki on making an action server [Link Here](https://docs.ros.org/en/foxy/Tutorials/Intermediate/Writing-an-Action-Server-Client/Py.html) to make one.
 
-The action server uses a special format that has no input value, only feedback for textual feedback 
+The action server uses a special format that has no input value, only feedback for textual feedback
 
 [//]: <> (TODO: look in code for params)
 
@@ -44,8 +44,7 @@ More documentation may come later.
 
 ## GUI
 
-The GUI works through a main window made in app.py (format?), which in essence makes a box that the GUI operates within. The actual content of 
-the GUI is made of a collection of modules.
+The GUI works through a main window made in app.py (format?), which in essence makes a box that the GUI operates within. The actual content of the GUI is made of a collection of modules.
 
 The GUI currently has 3 themes, light (default), dark and watermelon. Feel free to investigate those themes and add more as desired.
 
