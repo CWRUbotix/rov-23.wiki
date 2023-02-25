@@ -11,7 +11,7 @@ Server – Acts on a request that a Client sends
 ### Control Flow
 FIgure 1 shows the logic flow for the 2022-2023 season. Expect something similar for the following years.
 
-![image](images/Flowchart.png)
+![image](images/Architecture_Flowchart.png)
 
 #### Explanation
 Starting with the GUI/User Interface, there are two different monitors likely hosted on two different laptops. The GUI functions as shown in [subsystems](subsystems.md). It talks over ROS to the rest of the system. The first laptop will contain pilot essential functions, such as controls, flight cameras, and task selection. The second has lightly undefined behavior at the moment but will likely contain logger, float, and showcase processes.

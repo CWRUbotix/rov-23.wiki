@@ -1,4 +1,4 @@
-## Welcome to the rov-23 wiki!
+# Welcome to the rov-23 Wiki
 
 Please head over to [Enivironment Setup](https://github.com/cwruRobotics/rov-23/wiki/Environment-Setup) to setup your environment. 
 
@@ -6,5 +6,5 @@ Once you're done, I suggest you start reading with [Architecture](https://github
 
 Have fun, and good luck,
 
-\- Tyler Zupfer 
-<br> Chief Documentarian and chaos agent
+\- Tyler Zupfer  
+Chief Documentarian
