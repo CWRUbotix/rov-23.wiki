@@ -1,6 +1,8 @@
+# Connecting to the Pi with internet connectivity
+
 **IMPORTANT: You should either be on the Mac OS or the Windows OS but NOT Linux for these steps.**
 
-# Mac tutorial
+## Mac tutorial
 
 ### Configuring Network Settings
 
@@ -16,29 +18,25 @@ Set the IP Address to ```192.168.2.1```
 
 Set the Subnet Mask to ```255.255.255.0```
 
-<br>
-
 ### Sharing Internet Connection
 
 Now we will make sure the pi has internet connection. Go back to the System Preferences menu and select the "Sharing" icon (looks like a blue folder).
 
-Select "Internet Sharing" from the list on the left. You should now see a list of ports on the right. Select the relevant ports. If you are using the club's USB to ethernet adapter, select "USB 10/100 LAN". If you are using an additional adapter, since Mac Book's have like no ports, select any additional adapters (probably "USB ... LAN").
+Select "Internet Sharing" from the list on the left. You should now see a list of ports on the right. Select the relevant ports. If you are using the club's USB to ethernet adapter, select "USB 10/100 LAN". If you are using an additional adapter, since MacBook's have like no ports, select any additional adapters (probably "USB ... LAN").
 
 Once you have selected the ports, click the checkbox next to "Internet Sharing" to turn on Internet Sharing. 
 
 If you get a message that says "Your Internet connection cannot be shared because it is protected by 802.1X. Choose a different network to share or disable Internet Sharing.", turn off Internet Sharing, select a different WiFi network (CaseGuest seems to work, CaseWireless does not work), and then turn it on again. Repeat this step until you don't get an error.
 
-<br>
-
-### SSHing into the pi
+### SSHing into the Pi
 
 Run the following command in your terminal (you should be on Mac OS and NOT a virtual machine):
 
 ```ssh rov@192.168.2.2```
 
-When it prompts you for a password, the password is rov12345.
+When it prompts you for a password, the password is ```rov12345```.
 
-If this is successful, you should see `rov@12345 ~ %' in your terminal.
+If this is successful, you should see ```rov@12345 ~ %``` in your terminal.
 
 To check for internet connection, run the following command (it should run instantly if things are working):
 
@@ -46,7 +44,7 @@ To check for internet connection, run the following command (it should run insta
 
 If it working, you should see the following output:
 
-```
+``` bash
 PING google.com (172.217.0.174): 56 data bytes
 64 bytes from 172.217.0.174: icmp_seq=0 ttl=112 time=17.903 ms
 64 bytes from 172.217.0.174: icmp_seq=1 ttl=112 time=47.239 ms
@@ -55,8 +53,6 @@ PING google.com (172.217.0.174): 56 data bytes
 
 If this isn't working, tough luck broski.
 
-<br>
+## Windows tutorial
 
-# Windows tutorial
-
-???
+To be added.
