@@ -1,4 +1,4 @@
-# Connecting to the Pi with internet connectivity
+# Connecting to the Pi
 
 **IMPORTANT: You should either be on the Mac OS or the Windows OS but NOT Linux for these steps.**
 
