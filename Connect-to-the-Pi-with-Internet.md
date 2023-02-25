@@ -2,7 +2,7 @@
 
 # Mac tutorial
 
-### Connecting to the Pi
+### Configuring Network Settings
 
 Plug the pi into your computer. Then, open the System Preferences by clicking the  in the top left corner and selecting "System Preferences".
 
