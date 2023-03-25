@@ -61,7 +61,3 @@ To be added
 ## Human Input (PS5 and Keyboard Control)
 
 ### PS5
-
-[//]: <> (TODO: Add)
-
-### Keyboard
