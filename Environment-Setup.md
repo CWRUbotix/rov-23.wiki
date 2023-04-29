@@ -2,7 +2,7 @@
 
 ## Editor
 
-The majority of MATE ROV software is written in Python, with a dollop C++ for added flavor. Most of us use [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/) for editing. VSCode is a general-purpose editor, so go with that if you don't have either.
+The majority of MATE ROV software is written in Python, with a dollop of C++ for added flavor. Most of us use [Visual Studio Code](https://code.visualstudio.com/) or [PyCharm](https://www.jetbrains.com/pycharm/) for editing. VSCode is a general-purpose editor, so go with that if you don't have either.
 
 ## OS
 
